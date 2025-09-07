@@ -1,0 +1,98 @@
+2025-09-07T22:49:42.268022 - Request: $100.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T22:49:43.018928 - Request: $100.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T23:01:16.351539 - Request: $100.0, 000, reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T23:04:30.987611 - Request: $600.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T23:08:47.211943 - Request: $100.0, i didnt get the movie tickets , reddynitish20@gmail.com, Status: Pending Manager Approval
+2025-09-07T23:12:15.664361 - Request: $120.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T23:15:12.576249 - Request: $700.0, the package was damaged, reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T23:20:24.440843 - Request: $500.0, kig is sellimh, reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T23:27:14.695323 - Request: $600.0, the email is working , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T19:34:14.408Z - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-07T19:34:14.409Z - [33mPress CTRL+C to quit[0m
+2025-09-07T19:34:14.409Z -  * Restarting with stat
+2025-09-07T19:34:14.491Z -  * Debugger is active!
+2025-09-07T19:34:14.499Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:34:26.351Z - 127.0.0.1 - - [07/Sep/2025 19:34:26] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:27.362Z - 127.0.0.1 - - [07/Sep/2025 19:34:27] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:28.919Z - 127.0.0.1 - - [07/Sep/2025 19:34:28] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:29.390Z - 127.0.0.1 - - [07/Sep/2025 19:34:29] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:29.717Z - 127.0.0.1 - - [07/Sep/2025 19:34:29] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:29.932Z - 127.0.0.1 - - [07/Sep/2025 19:34:29] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:30.130Z - 127.0.0.1 - - [07/Sep/2025 19:34:30] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:30.297Z - 127.0.0.1 - - [07/Sep/2025 19:34:30] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:30.464Z - 127.0.0.1 - - [07/Sep/2025 19:34:30] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:30.641Z - 127.0.0.1 - - [07/Sep/2025 19:34:30] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:31.458Z - 127.0.0.1 - - [07/Sep/2025 19:34:31] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:34:36.560Z - 127.0.0.1 - - [07/Sep/2025 19:34:36] "GET / HTTP/1.1" 200 -
+2025-09-07T19:34:42.115Z - Request: $600.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T19:34:42.393Z - 127.0.0.1 - - [07/Sep/2025 19:34:42] "[32mPOST /submit HTTP/1.1[0m" 302 -
+2025-09-07T19:34:42.398Z - 127.0.0.1 - - [07/Sep/2025 19:34:42] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:35:30.512Z - 127.0.0.1 - - [07/Sep/2025 19:35:30] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:36:05.248Z - 127.0.0.1 - - [07/Sep/2025 19:36:05] "GET / HTTP/1.1" 200 -
+2025-09-07T19:36:17.540Z - Request: $125.0, hope this is working now , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T19:36:17.836Z - 127.0.0.1 - - [07/Sep/2025 19:36:17] "[32mPOST /submit HTTP/1.1[0m" 302 -
+2025-09-07T19:36:17.841Z - 127.0.0.1 - - [07/Sep/2025 19:36:17] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:39:36.163Z - 127.0.0.1 - - [07/Sep/2025 19:39:36] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:39:39.402Z - 127.0.0.1 - - [07/Sep/2025 19:39:39] "GET / HTTP/1.1" 200 -
+2025-09-07T19:39:45.077Z - Request: $126.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T19:39:45.398Z - 127.0.0.1 - - [07/Sep/2025 19:39:45] "[32mPOST /submit HTTP/1.1[0m" 302 -
+2025-09-07T19:39:45.403Z - 127.0.0.1 - - [07/Sep/2025 19:39:45] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:40:32.137Z -  * Detected change in '/Users/nitishreddy/Downloads/servicenow mvp/app.py', reloading
+2025-09-07T19:40:32.154Z -  * Restarting with stat
+2025-09-07T19:40:32.302Z -  * Debugger is active!
+2025-09-07T19:40:32.308Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:41:26.150Z - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-07T19:41:26.150Z - [33mPress CTRL+C to quit[0m
+2025-09-07T19:41:26.151Z -  * Restarting with stat
+2025-09-07T19:41:26.231Z -  * Debugger is active!
+2025-09-07T19:41:26.235Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:41:29.824Z - 127.0.0.1 - - [07/Sep/2025 19:41:29] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:41:33.806Z - 127.0.0.1 - - [07/Sep/2025 19:41:33] "GET / HTTP/1.1" 200 -
+2025-09-07T19:41:39.202Z - Request: $127.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T19:41:39.461Z - 127.0.0.1 - - [07/Sep/2025 19:41:39] "[32mPOST /submit HTTP/1.1[0m" 302 -
+2025-09-07T19:41:39.466Z - 127.0.0.1 - - [07/Sep/2025 19:41:39] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:43:07.830Z -  * Detected change in '/Users/nitishreddy/Downloads/servicenow mvp/app.py', reloading
+2025-09-07T19:43:07.852Z -  * Restarting with stat
+2025-09-07T19:43:08.001Z -  * Debugger is active!
+2025-09-07T19:43:08.007Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:44:04.354Z - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-07T19:44:04.354Z - [33mPress CTRL+C to quit[0m
+2025-09-07T19:44:04.354Z -  * Restarting with stat
+2025-09-07T19:44:04.441Z -  * Debugger is active!
+2025-09-07T19:44:04.445Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:44:09.733Z - 127.0.0.1 - - [07/Sep/2025 19:44:09] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:44:13.252Z - 127.0.0.1 - - [07/Sep/2025 19:44:13] "GET / HTTP/1.1" 200 -
+2025-09-07T19:44:18.261Z - Request: $128.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T19:44:19.149Z - 127.0.0.1 - - [07/Sep/2025 19:44:19] "[32mPOST /submit HTTP/1.1[0m" 302 -
+2025-09-07T19:44:19.151Z - 127.0.0.1 - - [07/Sep/2025 19:44:19] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:44:35.814Z - 127.0.0.1 - - [07/Sep/2025 19:44:35] "GET / HTTP/1.1" 200 -
+2025-09-07T19:44:45.485Z - Request: $129.0, i didnt get the movie tickets , reddynitish20@gmail.com, Status: Pending Manager Approval
+2025-09-07T19:44:47.279Z - 127.0.0.1 - - [07/Sep/2025 19:44:47] "[32mPOST /submit HTTP/1.1[0m" 302 -
+2025-09-07T19:44:47.284Z - 127.0.0.1 - - [07/Sep/2025 19:44:47] "GET /logs HTTP/1.1" 200 -
+2025-09-07T19:51:24.803Z -  * Detected change in '/Users/nitishreddy/Downloads/servicenow mvp/app.py', reloading
+2025-09-07T19:51:24.829Z -  * Restarting with stat
+2025-09-07T19:51:24.982Z -  * Debugger is active!
+2025-09-07T19:51:24.986Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:52:38.899Z -  * Detected change in '/Users/nitishreddy/Downloads/servicenow mvp/app.py', reloading
+2025-09-07T19:52:38.916Z -  * Restarting with stat
+2025-09-07T19:52:39.065Z -  * Debugger is active!
+2025-09-07T19:52:39.069Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:52:48.319Z -  * Detected change in '/Users/nitishreddy/Downloads/servicenow mvp/app.py', reloading
+2025-09-07T19:52:48.341Z -  * Restarting with stat
+2025-09-07T19:52:48.581Z -  * Debugger is active!
+2025-09-07T19:52:48.585Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:53:37.491Z - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-07T19:53:37.491Z - [33mPress CTRL+C to quit[0m
+2025-09-07T19:53:37.491Z -  * Restarting with stat
+2025-09-07T19:53:37.573Z -  * Debugger is active!
+2025-09-07T19:53:37.577Z -  * Debugger PIN: 137-818-528
+2025-09-07T19:53:42.872Z - 127.0.0.1 - - [07/Sep/2025 19:53:42] "[33mGET /logs HTTP/1.1[0m" 404 -
+2025-09-07T19:53:44.750Z - 127.0.0.1 - - [07/Sep/2025 19:53:44] "[33mGET /logs HTTP/1.1[0m" 404 -
+2025-09-07T19:53:48.895Z - 127.0.0.1 - - [07/Sep/2025 19:53:48] "GET / HTTP/1.1" 200 -
+2025-09-07T19:53:59.828Z - Request: $666.0, i didnt get the movie tickets , reddynitishfps@gmail.com, Status: Pending Manager Approval
+2025-09-07T19:54:01.162Z - 127.0.0.1 - - [07/Sep/2025 19:54:01] "[32mPOST /submit HTTP/1.1[0m" 302 -
+2025-09-07T19:54:01.166Z - 127.0.0.1 - - [07/Sep/2025 19:54:01] "GET / HTTP/1.1" 200 -
